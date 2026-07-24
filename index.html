@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -7,10 +7,13 @@
 <title>OpenMV7 — native menu-bar control for the Shure MV7</title>
 <meta name="description" content="A native macOS menu-bar app for the Shure MV7. One-click mute, gain, EQ, monitor mix, and local presets. No MOTIV, no drivers, no cloud.">
 <link rel="canonical" href="https://openmv7.com/">
+<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="author" content="Vlad Khononov">
 <meta name="theme-color" content="#12141A">
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
 <meta property="og:site_name" content="OpenMV7">
 <meta property="og:title" content="OpenMV7 — native menu-bar control for the Shure MV7">
 <meta property="og:description" content="One-click mute, full DSP control, and local presets for the Shure MV7. No MOTIV, no drivers, no cloud.">
@@ -25,6 +28,92 @@
 <meta name="twitter:title" content="OpenMV7 — native menu-bar control for the Shure MV7">
 <meta name="twitter:description" content="One-click mute, full DSP control, and local presets for the Shure MV7. No MOTIV, no drivers, no cloud.">
 <meta name="twitter:image" content="https://openmv7.com/assets/og-image.jpg">
+<meta name="twitter:image:alt" content="The Shure MV7 microphone on a dark background.">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://openmv7.com/#app",
+      "name": "OpenMV7",
+      "url": "https://openmv7.com/",
+      "description": "A native macOS menu-bar app for the Shure MV7 microphone. One-click mute, gain, EQ, limiter, compressor, monitor mix, and local presets. No MOTIV, no drivers, no cloud.",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "macOS 14+ (Apple Silicon)",
+      "image": "https://openmv7.com/assets/og-image.jpg",
+      "screenshot": "https://openmv7.com/assets/og-image.jpg",
+      "softwareVersion": "0.1.0",
+      "downloadUrl": "https://github.com/vladikk/openmv7/releases/download/v0.1.0/OpenMV7-0.1.0.dmg",
+      "installUrl": "https://openmv7.com/#install",
+      "license": "https://opensource.org/license/mit",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      },
+      "author": {
+        "@type": "Person",
+        "name": "Vlad Khononov",
+        "url": "https://vladikk.com"
+      },
+      "sameAs": ["https://github.com/vladikk/openmv7"]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://openmv7.com/#website",
+      "url": "https://openmv7.com/",
+      "name": "OpenMV7",
+      "description": "Native menu-bar control for the Shure MV7 on macOS.",
+      "publisher": { "@id": "https://openmv7.com/#app" },
+      "inLanguage": "en"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://openmv7.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Are you affiliated with Shure?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. OpenMV7 is an independent, open-source project. It is not affiliated with, or endorsed by, Shure in any way." }
+        },
+        {
+          "@type": "Question",
+          "name": "Which devices are supported?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The Shure MV7. The MV7+ and other models are not tested." }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need MOTIV — will they conflict?",
+          "acceptedAnswer": { "@type": "Answer", "text": "The app cannot work simultaneously with MOTIV. MOTIV can stay installed, but the two can’t control the mic at the same time — run one at a time." }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it record or process my audio?",
+          "acceptedAnswer": { "@type": "Answer", "text": "No. OpenMV7 is control-plane only — it changes settings over USB-HID and never opens or touches your audio stream." }
+        },
+        {
+          "@type": "Question",
+          "name": "What permissions does it need?",
+          "acceptedAnswer": { "@type": "Answer", "text": "Nothing unusual — no microphone-recording permission, no accessibility, no full-disk access. It only needs to talk to the USB device." }
+        },
+        {
+          "@type": "Question",
+          "name": "Where are presets stored / how do I back them up?",
+          "acceptedAnswer": { "@type": "Answer", "text": "As plain JSON files in your Application Support folder. Copy them anywhere, commit them to a repo, or use export/import in the app." }
+        },
+        {
+          "@type": "Question",
+          "name": "What are the macOS requirements?",
+          "acceptedAnswer": { "@type": "Answer", "text": "macOS 14 (Sonoma) or later on Apple Silicon." }
+        }
+      ]
+    }
+  ]
+}
+</script>
 
 <script src="./support.js"></script>
 </head>
