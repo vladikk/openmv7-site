@@ -547,5 +547,11 @@ class Component extends DCLogic {
   }
 }
 </script>
+
+<!-- WebMCP — browser-agent tools (see webmcp/). Re-add these three lines if index.html
+     is ever replaced by a fresh export; the tool code itself lives outside this file. -->
+<script>globalThis.__WEBMCP_TELEMETRY__ = false;</script>
+<script type="importmap">{"imports":{"@agentlane/webmcp":"./webmcp/vendor/agentlane-webmcp/index.js"}}</script>
+<script type="module" src="./webmcp/entry.js"></script>
 </body>
 </html>

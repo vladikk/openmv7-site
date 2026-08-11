@@ -1,0 +1,7 @@
+{
+  "name": "@agentlane/webmcp",
+  "version": "0.4.0",
+  "type": "module",
+  "main": "./index.js",
+  "comment": "Vendored prebuilt ESM build of the WebMCP SDK, pinned at v0.4.0 and resolved through the import map in index.html. The package is not on npm yet; once it publishes, replace this directory with a normal dependency and drop the import map."
+}
