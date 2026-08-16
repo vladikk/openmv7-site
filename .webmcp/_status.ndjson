@@ -14,3 +14,4 @@
 {"ts":"2026-08-16T13:53:15Z","suggestion":"get_install_options","step":"verify","state":"start"}
 {"ts":"2026-08-16T13:59:43Z","suggestion":"ask_site","step":"verify","state":"done","outcome":"verified"}
 {"ts":"2026-08-16T13:59:43Z","suggestion":"get_install_options","step":"verify","state":"done","outcome":"verified"}
+{"ts":"2026-08-16T14:01:13Z","phase":"done"}
