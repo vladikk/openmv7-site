@@ -1,0 +1,39 @@
+{
+  "site": "openmv7.com",
+  "journey": "openmv7.com is one static page with one job: convince you to install OpenMV7, a free open-source macOS menu-bar app that controls the Shure MV7 microphone without Shure's MOTIV software. There is no cart, no booking, no account, and not a single form or input anywhere on it — six anchored sections of copy (hero, control-panel walkthrough, features, local-first claims, install, FAQ) and one CTA, \"Download for macOS\". So a visitor does exactly two things here. First they interrogate the page, because installing something that talks to hardware they already own is a trust decision: will it fight with MOTIV, does it record my audio, what permissions does it want, will it run on my Mac, where do my presets live, who is behind this. Then, once convinced, they ask for the install — the Homebrew command, the .dmg, or the source build. Those two acts are the entire agent surface. The band for a brochure site like this is 1-2 tools, and the discipline is to stop there rather than invent a cart, a lead form, or a set of navigate/search/open-section tools that would only re-skin the retrieval tool.",
+  "suggestions": [
+    {
+      "id": "ask_site",
+      "name": "ask_site",
+      "description": "Answer questions about OpenMV7 from this site's own content — what the app does, the control-panel walkthrough, the feature list, its local-first and privacy claims, install options, macOS requirements, licensing, and the full FAQ. Use this whenever someone asks anything about OpenMV7, the Shure MV7 microphone it controls, or how it relates to Shure's MOTIV app. Returns the matching content sections with their titles, text, and the on-page anchor for each so you can point the user at the right part of the page; if nothing matches, returns an empty list plus a note saying the site has no content on that topic.",
+      "why": "Lets a visitor get a straight answer to the questions that decide whether they install it — will it clash with MOTIV, does it record me, will it run on my Mac — instead of scrolling the page hunting for it.",
+      "status": "approved",
+      "params": [
+        {
+          "name": "query",
+          "type": "string",
+          "description": "What the visitor wants to know, in their own words."
+        },
+        {
+          "name": "limit",
+          "type": "integer",
+          "description": "How many content sections to return at most. Defaults to 5."
+        }
+      ]
+    },
+    {
+      "id": "get_install_options",
+      "name": "get_install_options",
+      "description": "Return every way to install OpenMV7 on macOS — the Homebrew cask command, the direct .dmg download URL for the current release, and the build-from-source git command — together with the system requirements (macOS 14 Sonoma or later, Apple Silicon) and the license. Use this when someone asks how to get, download, or install the app, or which install method to pick. Scrolls the page to the Install section so the user sees the same three options on screen. Returns the install methods with their exact commands and links; it does not download or install anything.",
+      "why": "Turns \"how do I get this?\" into the exact command or link to run, instead of the visitor copying it by eye off the page.",
+      "status": "approved",
+      "params": [
+        {
+          "name": "method",
+          "type": "string",
+          "description": "Optional filter — homebrew, dmg, or source. Omit to get all three."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{"ts":"2026-08-18T09:04:06Z","phase":"propose"}
+{"ts":"2026-08-18T09:05:07Z","phase":"build"}
+{"ts":"2026-08-18T09:05:07Z","suggestion":"ask_site","step":"code","state":"start"}
+{"ts":"2026-08-18T09:05:07Z","suggestion":"get_install_options","step":"code","state":"start"}
+{"ts":"2026-08-18T09:06:50Z","suggestion":"ask_site","step":"code","state":"done"}
+{"ts":"2026-08-18T09:06:50Z","suggestion":"get_install_options","step":"code","state":"done"}
+{"ts":"2026-08-18T09:06:50Z","suggestion":"ask_site","step":"verify","state":"start"}
+{"ts":"2026-08-18T09:06:50Z","suggestion":"ask_site","step":"verify","state":"done","outcome":"verified"}
+{"ts":"2026-08-18T09:06:50Z","suggestion":"get_install_options","step":"verify","state":"start"}
+{"ts":"2026-08-18T09:06:50Z","suggestion":"get_install_options","step":"verify","state":"done","outcome":"verified"}
+{"ts":"2026-08-18T09:06:50Z","phase":"review"}
+{"ts":"2026-08-18T09:07:16Z","phase":"verify"}
+{"ts":"2026-08-18T09:07:16Z","suggestion":"ask_site","step":"verify","state":"start"}
+{"ts":"2026-08-18T09:07:16Z","suggestion":"get_install_options","step":"verify","state":"start"}
+{"ts":"2026-08-18T09:07:54Z","suggestion":"ask_site","step":"verify","state":"done","outcome":"verified"}
+{"ts":"2026-08-18T09:07:54Z","suggestion":"get_install_options","step":"verify","state":"done","outcome":"verified"}
