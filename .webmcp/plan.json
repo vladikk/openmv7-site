@@ -1,0 +1,39 @@
+{
+  "site": "openmv7.com",
+  "journey": "A visitor lands on openmv7.com — a single static page for OpenMV7, a free open-source macOS menu-bar app that controls a Shure MV7 microphone. There is nothing to buy, book or sign up for: the page explains what the app does (one-click mute, full DSP control, monitor mix, local presets, live sync, hot-plug), walks through the control panel, argues the local-first case (no account, no telemetry, no cloud, control-plane only), lists three install paths, and answers seven FAQs. So the visitor does two things: they ask questions — \"does this work with MOTIV?\", \"does it record my audio?\", \"which macOS do I need?\", \"where are presets stored?\" — and, once convinced, they ask for the way in: the Homebrew command, the .dmg link, or the source build. Those two moments are the whole journey, and they are what these tools serve, so an agent answers from the site's own wording and the site's own current release instead of scraping the rendered page.",
+  "suggestions": [
+    {
+      "id": "ask_site",
+      "name": "ask_site",
+      "description": "Answer a visitor's question about OpenMV7 from this site's own copy — what the app does, the control-panel walkthrough, the local-first and privacy claims, install options, macOS requirements, licensing, Shure affiliation and the full FAQ. Use it whenever the user asks what OpenMV7 is, whether it fits their setup, or anything else this page already explains, instead of reading the rendered page. Returns the matching sections with their heading, text and on-page anchor, and scrolls the page to the best match. If nothing matches, returns an empty list with a note saying so.",
+      "why": "Visitors arrive asking whether this app does what they need, and this lets an assistant answer in the site's own words instead of guessing.",
+      "status": "approved",
+      "params": [
+        {
+          "name": "query",
+          "type": "string",
+          "description": "The visitor's question or keywords, e.g. \"does it work with MOTIV\" or \"presets\"."
+        },
+        {
+          "name": "limit",
+          "type": "integer",
+          "description": "Maximum number of matching sections to return. Defaults to 5."
+        }
+      ]
+    },
+    {
+      "id": "get_install_options",
+      "name": "get_install_options",
+      "description": "Return every way to install OpenMV7 on macOS — the Homebrew cask command, the direct .dmg download URL for the current release, and the build-from-source clone command — along with the current version and the macOS and hardware requirements. Use it when the user asks how to install, download or update OpenMV7, or which release is current. Scrolls the page to the Install section so the user sees the same options. Read-only: it does not download, install or run anything.",
+      "why": "Someone who decides to try the app needs the exact command or download link for their setup, without hunting for it on the page.",
+      "status": "approved",
+      "params": [
+        {
+          "name": "method",
+          "type": "string",
+          "description": "Narrow the answer to one path: \"homebrew\", \"dmg\" or \"source\". Defaults to all three."
+        }
+      ]
+    }
+  ]
+}

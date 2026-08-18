@@ -116,6 +116,12 @@
 </script>
 
 <script src="./support.js"></script>
+
+<!-- WebMCP tools — lets browser agents answer from this page's own content. -->
+<script type="importmap">
+{ "imports": { "@nekuda/webmcp-sdk": "./webmcp/vendor/nekuda-webmcp-sdk-0.4.0.js" } }
+</script>
+<script type="module" src="./webmcp/entry.js"></script>
 </head>
 <body>
 <x-dc>
