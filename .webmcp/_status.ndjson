@@ -17,3 +17,5 @@
 {"ts":"2026-08-18T10:14:22Z","run_step":"docs","state":"start"}
 {"ts":"2026-08-18T10:14:42Z","run_step":"docs","state":"done"}
 {"ts":"2026-08-18T10:14:42Z","run_step":"pr","state":"start"}
+{"ts":"2026-08-18T10:15:48Z","run_step":"pr","state":"done"}
+{"ts":"2026-08-18T10:15:48Z","phase":"done"}
